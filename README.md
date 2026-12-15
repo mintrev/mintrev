@@ -1,1 +1,1 @@
-## Hi there 👋, this mintre!
+## Hi there 👋, this mintrev!
